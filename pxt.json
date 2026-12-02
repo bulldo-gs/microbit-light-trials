@@ -1,0 +1,8 @@
+{
+  "name": "light-trials",
+  "description": "Keep two light trials apart when their clocks both start at zero.",
+  "dependencies": {"core": "*", "datalogger": "*"},
+  "files": ["main.ts", "README.md"],
+  "preferredEditor": "tsprj",
+  "supportedTargets": ["microbit"]
+}
